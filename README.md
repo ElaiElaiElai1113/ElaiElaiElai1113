@@ -1,6 +1,6 @@
 # Elijah De Los Santos
 
-I’m a full-stack developer in Davao City, Philippines, open to full-time remote roles. I build marketplaces, booking systems and learning tools with React, Next.js, TypeScript, Supabase and PostgreSQL. I also automate repetitive work with Python and Playwright.
+I’m a full-stack developer in Davao City, Philippines, open to full-time remote work. I build learning platforms, dealership software and commerce tools with React, Next.js, TypeScript and PostgreSQL. I focus on keeping records consistent when connections drop or requests overlap.
 
 [Portfolio](https://portfolio-inky-eight-48.vercel.app/) · [Résumé (PDF)](https://portfolio-inky-eight-48.vercel.app/elijah-de-los-santos-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/elijah-delos-santos-19bb9130a/)
 
@@ -20,6 +20,14 @@ I built course publishing and progress tracking with React, TypeScript and Supab
 
 [My team contributions and the independent Canopy demo](https://github.com/ElaiElaiElai1113/canopy-learning-lab/blob/main/CASE-STUDY.md)
 
+## [EasyDrive Canada](https://portfolio-inky-eight-48.vercel.app/projects/easydrive-ecosystem) · Client projects
+
+I built batch inventory imports in Next.js and Supabase and fixed a matching rule that could merge different vehicles with the same stock number. I connected insurance inquiries to the dealer CRM, built appointment APIs and added a PostgreSQL rule against double bookings.
+
+- **WarrantyHub.** I matched warranty add-ons to coverage terms, built printable contracts and worked on provider onboarding and team access.
+- **Dealer operations.** I calculated monthly and biweekly payments, assembled purchase documents and restricted signature fields to the assigned buyer.
+- **BridgeWork.** I migrated booking, quote and payment routes to Supabase Edge Functions while keeping older routes available during migration.
+
 ## Open-source tools for job seekers
 
 I built two tools to help developers decide when to reach out to a company and which work sample to share.
@@ -32,9 +40,12 @@ A React and TypeScript inbox for tracking changes in company RSS and Atom feeds.
 
 ### [Developer Outreach Skills](https://github.com/ElaiElaiElai1113/developer-outreach-skills)
 
-Eleven Codex skills and a Python helper for researching employers, checking remote eligibility and drafting introductions for review. The [hiring signals skill](https://github.com/ElaiElaiElai1113/developer-outreach-skills/blob/main/skills/hiring-signals/SKILL.md) shows how a product announcement can guide research while hiring status stays unconfirmed. [Read the case study](https://portfolio-inky-eight-48.vercel.app/projects/developer-outreach-skills)
+A collection of Codex skills and a Python helper for researching employers, checking remote eligibility and drafting introductions for review. The [hiring signals skill](https://github.com/ElaiElaiElai1113/developer-outreach-skills/blob/main/skills/hiring-signals/SKILL.md) shows how a product announcement can guide research while hiring status stays unconfirmed. [Read the case study](https://portfolio-inky-eight-48.vercel.app/projects/developer-outreach-skills)
 
 ## More code you can explore
+
+- **[Vyntra](https://github.com/ElaiElaiElai1113/Vyntra)** — A visual workflow builder with AI generation, usage controls and Supabase Edge Functions.
+- **[IssuePilot](https://github.com/ElaiElaiElai1113/IssuePilot)** — A workspace for tracking issues, QA evidence and changes in status.
 
 - **[DailyMacros](https://github.com/ElaiElaiElai1113/dailymacros)** — Customers build a shake and see the nutrition totals change. The [nutrition tests](https://github.com/ElaiElaiElai1113/dailymacros/blob/main/src/utils/__tests__/nutrition.test.ts) show how the app converts scoops and milliliters to grams. [Live demo](https://dailymacros-rho.vercel.app/)
 - **[Pokebuddy](https://github.com/ElaiElaiElai1113/pokebuddy)** — A React and Django study assistant that retrieves Pokémon data with ChromaDB and cites the records behind its answers.
@@ -42,7 +53,10 @@ Eleven Codex skills and a Python helper for researching employers, checking remo
 
 ## Other client work
 
+- **[Commerce](https://portfolio-inky-eight-48.vercel.app/projects/innerfire-co)** — I connected a Flutter rewards app to Shopify checkout, checked for changes to the cart and tested refunds and cancellations.
+- **[Internal tools](https://portfolio-inky-eight-48.vercel.app/projects/internal-operations)** — I built timesheet approvals that flag conflicting edits and keep pending requests visible across pay periods.
+
 - **[B2B credit marketplace](https://portfolio-inky-eight-48.vercel.app/projects/synergize-business-group)** — I built the credit workflow that verifies the available balance when a purchase posts. I also made membership approvals safe to retry.
-- **[EasyDrive Canada & Finance](https://portfolio-inky-eight-48.vercel.app/projects/easydrive-ecosystem)** — I fixed an inventory sync bug that could merge distinct listings with the same stock number. I added a database constraint to prevent double bookings and wrote Playwright tests for appointment management.
 - **[Stadiops](https://portfolio-inky-eight-48.vercel.app/projects/stadiops)** — I worked on participant selection and checkout for a Next.js booking platform. I fixed a bug triggered when an account owner and a dependent shared an ID, then added a regression test.
-- **pvDOCS** — I automated FormBay submissions with Playwright, including validation, duplicate prevention and status checks.
+- **pvDOCS** — I automated FormBay submissions with TypeScript and Playwright, including validation, duplicate prevention and status checks.
+
