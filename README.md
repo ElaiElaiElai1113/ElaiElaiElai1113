@@ -1,6 +1,6 @@
 # Elijah De Los Santos
 
-I’m a full-stack developer in Davao City, Philippines, open to full-time remote work. I build learning platforms, dealership software and commerce tools with React, Next.js, TypeScript and PostgreSQL. I focus on keeping records consistent when connections drop or requests overlap.
+I’m a full-stack developer in Davao City, Philippines, open to full-time remote work. I build business applications with React, Next.js, TypeScript and PostgreSQL. My tests cover cases like two people booking the same slot or a retry saving the same record twice.
 
 [Portfolio](https://portfolio-inky-eight-48.vercel.app/) · [Résumé (PDF)](https://portfolio-inky-eight-48.vercel.app/elijah-de-los-santos-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/elijah-delos-santos-19bb9130a/)
 
@@ -10,37 +10,22 @@ What happens when two learners ask the same question but only one can read the s
 
 [Try the interactive demo](https://portfolio-inky-eight-48.vercel.app/projects/canopy) · [See how I tested it](https://github.com/ElaiElaiElai1113/canopy-learning-lab/blob/main/CASE-STUDY.md)
 
-## Setterlun University · Learning platform team
+## Selected client work
 
-I built course publishing and progress tracking with React, TypeScript and Supabase. Long lessons were expensive to search, so I moved repeated text processing into stored PostgreSQL search vectors. I compared the result order and checked that each learner could still see only the right lessons.
+**Setterlun University · Contract**  
+I built course publishing and progress tracking and moved repeated search work into stored PostgreSQL vectors. I checked that results kept their order and respected each learner’s permissions. In an earlier version I built retrieval over documents and transcripts. I also tested overlapping voice usage reports and helped release 18 database migrations.
 
-- **AI retrieval.** In an earlier version, I parsed documents and transcripts, split them into passages, generated embeddings and checked citations against the passages supplied to the model. The team later changed that implementation.
-- **Agent workflows.** I built reusable briefs, saved sources and run histories. When a result was uncertain, users could check what had finished before trying again.
-- **Voice and reliability.** I built server-side logic to reserve voice usage and reconcile it with provider reports. I tested overlapping requests and duplicate reports locally in PostgreSQL. I also worked on audio recovery, duplicate webhook handling and interrupted saves.
+**[EasyDrive Canada](https://portfolio-inky-eight-48.vercel.app/projects/easydrive-ecosystem) · Client projects**  
+I fixed an import that could merge vehicles sharing a stock number, added a PostgreSQL constraint to prevent double bookings and tested scheduling with Playwright. I also built fleet quotes and buyer-specific signature fields.
 
-[My team contributions and the independent Canopy demo](https://github.com/ElaiElaiElai1113/canopy-learning-lab/blob/main/CASE-STUDY.md)
+- **WarrantyHub** — Warranty pricing, printable contracts, provider onboarding and team access.
+- **BridgeWork** — Migrated booking, quote and payment routes to Supabase Edge Functions while keeping older routes available.
 
-## [EasyDrive Canada](https://portfolio-inky-eight-48.vercel.app/projects/easydrive-ecosystem) · Client projects
-
-I built batch inventory imports in Next.js and Supabase and fixed a matching rule that could merge different vehicles with the same stock number. I connected insurance inquiries to the dealer CRM, built appointment APIs and added a PostgreSQL rule against double bookings.
-
-- **WarrantyHub.** I matched warranty add-ons to coverage terms, built printable contracts and worked on provider onboarding and team access.
-- **Dealer operations.** I calculated monthly and biweekly payments, assembled purchase documents and restricted signature fields to the assigned buyer.
-- **BridgeWork.** I migrated booking, quote and payment routes to Supabase Edge Functions while keeping older routes available during migration.
-
-## Open-source tools for job seekers
-
-I built two tools to help developers decide when to reach out to a company and which work sample to share.
-
-### [Company Watch](https://github.com/ElaiElaiElai1113/company-watch)
+## [Company Watch](https://github.com/ElaiElaiElai1113/company-watch)
 
 A React and TypeScript inbox for tracking changes in company RSS and Atom feeds. The local app uses embedded PostgreSQL to keep revision history and review decisions.
 
 [Try the demo](https://company-watch-blush.vercel.app/) with fictional data. Run a check, save the Northline update, then simulate a timeout and retry. The update stays saved exactly once. [Read the case study](https://portfolio-inky-eight-48.vercel.app/projects/company-watch) · [See the storage tests](https://github.com/ElaiElaiElai1113/company-watch/blob/main/tests/worker.test.ts)
-
-### [Developer Outreach Skills](https://github.com/ElaiElaiElai1113/developer-outreach-skills)
-
-A collection of Codex skills and a Python helper for researching employers, checking remote eligibility and drafting introductions for review. The [hiring signals skill](https://github.com/ElaiElaiElai1113/developer-outreach-skills/blob/main/skills/hiring-signals/SKILL.md) shows how a product announcement can guide research while hiring status stays unconfirmed. [Read the case study](https://portfolio-inky-eight-48.vercel.app/projects/developer-outreach-skills)
 
 ## More code you can explore
 
@@ -60,3 +45,6 @@ A collection of Codex skills and a Python helper for researching employers, chec
 - **[Stadiops](https://portfolio-inky-eight-48.vercel.app/projects/stadiops)** — I worked on participant selection and checkout for a Next.js booking platform. I fixed a bug triggered when an account owner and a dependent shared an ID, then added a regression test.
 - **pvDOCS** — I automated FormBay submissions with TypeScript and Playwright, including validation, duplicate prevention and status checks.
 
+## [Developer Outreach Skills](https://github.com/ElaiElaiElai1113/developer-outreach-skills)
+
+A collection of Codex skills and a Python helper for researching employers, checking remote eligibility and drafting introductions for review. The [hiring signals skill](https://github.com/ElaiElaiElai1113/developer-outreach-skills/blob/main/skills/hiring-signals/SKILL.md) shows how a product announcement can guide research while hiring status stays unconfirmed. [Read the case study](https://portfolio-inky-eight-48.vercel.app/projects/developer-outreach-skills)
