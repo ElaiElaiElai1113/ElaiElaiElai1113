@@ -10,6 +10,16 @@ What happens when two learners ask the same question but only one can read the s
 
 [Try the interactive demo](https://portfolio-inky-eight-48.vercel.app/projects/canopy) · [See how I tested it](https://github.com/ElaiElaiElai1113/canopy-learning-lab/blob/main/CASE-STUDY.md)
 
+## Setterlun University · Learning platform team
+
+I built course publishing and progress tracking with React, TypeScript and Supabase. Long lessons were expensive to search, so I moved repeated text processing into stored PostgreSQL search vectors. I compared the result order and checked that each learner could still see only the right lessons.
+
+- **AI retrieval.** In an earlier version, I parsed documents and transcripts, split them into passages, generated embeddings and checked citations against the passages supplied to the model. The team later changed that implementation.
+- **Agent workflows.** I built reusable briefs, saved sources and run histories. When a result was uncertain, users could check what had finished before trying again.
+- **Voice and reliability.** I built server-side logic to reserve voice usage and reconcile it with provider reports. I tested overlapping requests and duplicate reports locally in PostgreSQL. I also worked on audio recovery, duplicate webhook handling and interrupted saves.
+
+[My team contributions and the independent Canopy demo](https://github.com/ElaiElaiElai1113/canopy-learning-lab/blob/main/CASE-STUDY.md)
+
 ## Open-source tools for job seekers
 
 I built two tools to help developers decide when to reach out to a company and which work sample to share.
@@ -30,10 +40,9 @@ Eleven Codex skills and a Python helper for researching employers, checking remo
 - **[Pokebuddy](https://github.com/ElaiElaiElai1113/pokebuddy)** — A React and Django study assistant that retrieves Pokémon data with ChromaDB and cites the records behind its answers.
 - **[GoDavao](https://github.com/ElaiElaiElai1113/GoDavao)** — Our team built a Flutter ridesharing prototype for Davao City. The [fare tests](https://github.com/ElaiElaiElai1113/GoDavao/blob/main/test/unit/services/fare_service_test.dart) cover minimum fares and night surcharges.
 
-## Selected client work
+## Other client work
 
 - **[B2B credit marketplace](https://portfolio-inky-eight-48.vercel.app/projects/synergize-business-group)** — I built the credit workflow that verifies the available balance when a purchase posts. I also made membership approvals safe to retry.
-- **[Setterlun University](https://portfolio-inky-eight-48.vercel.app/experience)** — On the learning platform team, I built course publishing and progress tracking, improved PostgreSQL lesson search and checked access rules. In an earlier version, I built retrieval over documents and transcripts. Canopy is my independent demo of related ideas.
 - **[EasyDrive Canada & Finance](https://portfolio-inky-eight-48.vercel.app/projects/easydrive-ecosystem)** — I fixed an inventory sync bug that could merge distinct listings with the same stock number. I added a database constraint to prevent double bookings and wrote Playwright tests for appointment management.
 - **[Stadiops](https://portfolio-inky-eight-48.vercel.app/projects/stadiops)** — I worked on participant selection and checkout for a Next.js booking platform. I fixed a bug triggered when an account owner and a dependent shared an ID, then added a regression test.
 - **pvDOCS** — I automated FormBay submissions with Playwright, including validation, duplicate prevention and status checks.
