@@ -4,16 +4,17 @@ I’m a full-stack developer in Davao City, Philippines, open to full-time remot
 
 [Portfolio](https://portfolio-inky-eight-48.vercel.app/) · [Résumé (PDF)](https://portfolio-inky-eight-48.vercel.app/elijah-de-los-santos-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/elijah-delos-santos-19bb9130a/)
 
-## [Canopy](https://github.com/ElaiElaiElai1113/canopy-learning-lab) · AI search and access control
+## [Canopy](https://github.com/ElaiElaiElai1113/canopy-learning-lab) · Independent AI demo
 
-What happens when two learners ask the same question but only one can read the source? I built Canopy with fictional lessons and learners to test that question. It also checks model answers against the underlying records. In one test, a model reported 60% attendance for four out of ten people. The check caught it.
+What happens when two learners ask the same question but only one can read the source? I built Canopy with sample lessons and two learner accounts to test that question. It also checks model answers against the underlying records. In one test, a model reported 60% attendance for four out of ten people. The check caught it.
 
 [Try the interactive demo](https://portfolio-inky-eight-48.vercel.app/projects/canopy) · [See how I tested it](https://github.com/ElaiElaiElai1113/canopy-learning-lab/blob/main/CASE-STUDY.md)
 
 ## Selected client work
 
-**Setterlun University · Contract**  
-I built course publishing and progress tracking and moved repeated search work into stored PostgreSQL vectors. I checked that results kept their order and respected each learner’s permissions. In an earlier version I built retrieval over documents and transcripts. I also tested overlapping voice usage reports and helped release 18 database migrations.
+**Confidential education platform · Full-stack contract**
+
+I built course publishing and progress tracking, improved lesson search and tested whether learners could access the right material. I also worked on recovering interrupted saves without duplicating work.
 
 **[EasyDrive Canada](https://portfolio-inky-eight-48.vercel.app/projects/easydrive-ecosystem) · Client projects**  
 I fixed an import that could merge vehicles sharing a stock number, added a PostgreSQL constraint to prevent double bookings and tested scheduling with Playwright. I also built fleet quotes and buyer-specific signature fields.
@@ -25,7 +26,7 @@ I fixed an import that could merge vehicles sharing a stock number, added a Post
 
 A React and TypeScript inbox for tracking changes in company RSS and Atom feeds. The local app uses embedded PostgreSQL to keep revision history and review decisions.
 
-[Try the demo](https://company-watch-blush.vercel.app/) with fictional data. Run a check, save the Northline update, then simulate a timeout and retry. The update stays saved exactly once. [Read the case study](https://portfolio-inky-eight-48.vercel.app/projects/company-watch) · [See the storage tests](https://github.com/ElaiElaiElai1113/company-watch/blob/main/tests/worker.test.ts)
+[Try the demo](https://company-watch-blush.vercel.app/) with sample data. Run a check, save the Northline update, then simulate a timeout and retry. The update stays saved exactly once. [Read the case study](https://portfolio-inky-eight-48.vercel.app/projects/company-watch) · [See the storage tests](https://github.com/ElaiElaiElai1113/company-watch/blob/main/tests/worker.test.ts)
 
 ## More code you can explore
 
