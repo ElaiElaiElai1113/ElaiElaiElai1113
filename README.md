@@ -2,13 +2,13 @@
 
 I’m a full-stack developer in Davao City, Philippines, open to full-time remote work. I build business applications with React, Next.js, TypeScript and PostgreSQL. My tests cover cases like two people booking the same slot or a retry saving the same record twice.
 
-[Portfolio](https://portfolio-inky-eight-48.vercel.app/) · [Résumé (PDF)](https://portfolio-inky-eight-48.vercel.app/elijah-de-los-santos-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/elijah-delos-santos-19bb9130a/)
+[Portfolio](https://elijahds.vercel.app/) · [Résumé (PDF)](https://elijahds.vercel.app/elijah-de-los-santos-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/elijah-delos-santos-19bb9130a/)
 
 ## [Canopy](https://github.com/ElaiElaiElai1113/canopy-learning-lab) · Independent AI demo
 
 What happens when two learners ask the same question but only one can read the source? I built Canopy with sample lessons and two learner accounts to test that question. It also checks model answers against the underlying records. In one test, a model reported 60% attendance for four out of ten people. The check caught it.
 
-[Try the interactive demo](https://portfolio-inky-eight-48.vercel.app/projects/canopy) · [See how I tested it](https://github.com/ElaiElaiElai1113/canopy-learning-lab/blob/main/CASE-STUDY.md)
+[Try the interactive demo](https://elijahds.vercel.app/projects/canopy) · [See how I tested it](https://github.com/ElaiElaiElai1113/canopy-learning-lab/blob/main/CASE-STUDY.md)
 
 ## Selected client work
 
@@ -16,7 +16,7 @@ What happens when two learners ask the same question but only one can read the s
 
 I built course publishing and progress tracking, improved lesson search and tested whether learners could access the right material. I also worked on recovering interrupted saves without duplicating work.
 
-**[EasyDrive Canada](https://portfolio-inky-eight-48.vercel.app/projects/easydrive-ecosystem) · Client projects**  
+**[EasyDrive Canada](https://elijahds.vercel.app/projects/easydrive-ecosystem) · Client projects**<br>
 I fixed an import that could merge vehicles sharing a stock number, added a PostgreSQL constraint to prevent double bookings and tested scheduling with Playwright. I also built fleet quotes and buyer-specific signature fields.
 
 - **WarrantyHub** — Warranty pricing, printable contracts, provider onboarding and team access.
@@ -26,7 +26,7 @@ I fixed an import that could merge vehicles sharing a stock number, added a Post
 
 A React and TypeScript inbox for tracking changes in company RSS and Atom feeds. The local app uses embedded PostgreSQL to keep revision history and review decisions.
 
-[Try the demo](https://company-watch-blush.vercel.app/) with sample data. Run a check, save the Northline update, then simulate a timeout and retry. The update stays saved exactly once. [Read the case study](https://portfolio-inky-eight-48.vercel.app/projects/company-watch) · [See the storage tests](https://github.com/ElaiElaiElai1113/company-watch/blob/main/tests/worker.test.ts)
+[Try the demo](https://company-watch-blush.vercel.app/) with sample data. Run a check, save the Northline update, then simulate a timeout and retry. The update stays saved exactly once. [Read the case study](https://elijahds.vercel.app/projects/company-watch) · [See the storage tests](https://github.com/ElaiElaiElai1113/company-watch/blob/main/tests/worker.test.ts)
 
 ## More code you can explore
 
@@ -39,13 +39,13 @@ A React and TypeScript inbox for tracking changes in company RSS and Atom feeds.
 
 ## Other client work
 
-- **[Commerce](https://portfolio-inky-eight-48.vercel.app/projects/innerfire-co)** — I connected a Flutter rewards app to Shopify checkout, checked for changes to the cart and tested refunds and cancellations.
-- **[Internal tools](https://portfolio-inky-eight-48.vercel.app/projects/internal-operations)** — I built timesheet approvals that flag conflicting edits and keep pending requests visible across pay periods.
+- **[Commerce](https://elijahds.vercel.app/projects/innerfire-co)** — I connected a Flutter rewards app to Shopify checkout, checked for changes to the cart and tested refunds and cancellations.
+- **[Internal tools](https://elijahds.vercel.app/projects/internal-operations)** — I built timesheet approvals that flag conflicting edits and keep pending requests visible across pay periods.
 
-- **[B2B credit marketplace](https://portfolio-inky-eight-48.vercel.app/projects/synergize-business-group)** — I built the credit workflow that verifies the available balance when a purchase posts. I also made membership approvals safe to retry.
-- **[Stadiops](https://portfolio-inky-eight-48.vercel.app/projects/stadiops)** — I worked on participant selection and checkout for a Next.js booking platform. I fixed a bug triggered when an account owner and a dependent shared an ID, then added a regression test.
+- **[B2B credit marketplace](https://elijahds.vercel.app/projects/synergize-business-group)** — I built the credit workflow that verifies the available balance when a purchase posts. I also made membership approvals safe to retry.
+- **[Stadiops](https://elijahds.vercel.app/projects/stadiops)** — I worked on participant selection and checkout for a Next.js booking platform. I fixed a bug triggered when an account owner and a dependent shared an ID, then added a regression test.
 - **pvDOCS** — I automated FormBay submissions with TypeScript and Playwright, including validation, duplicate prevention and status checks.
 
 ## [Developer Outreach Skills](https://github.com/ElaiElaiElai1113/developer-outreach-skills)
 
-A collection of Codex skills and a Python helper for researching employers, checking remote eligibility and drafting introductions for review. The [hiring signals skill](https://github.com/ElaiElaiElai1113/developer-outreach-skills/blob/main/skills/hiring-signals/SKILL.md) shows how a product announcement can guide research while hiring status stays unconfirmed. [Read the case study](https://portfolio-inky-eight-48.vercel.app/projects/developer-outreach-skills)
+A collection of Codex skills and a Python helper for researching employers, checking remote eligibility and drafting introductions for review. The [hiring signals skill](https://github.com/ElaiElaiElai1113/developer-outreach-skills/blob/main/skills/hiring-signals/SKILL.md) shows how a product announcement can guide research while hiring status stays unconfirmed. [Read the case study](https://elijahds.vercel.app/projects/developer-outreach-skills)
